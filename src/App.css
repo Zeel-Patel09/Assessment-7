@@ -1,0 +1,46 @@
+.user-app { max-width: 900px; margin: 2rem auto; padding: 1rem 2rem; font-family: 'Segoe UI', sans-serif; }
+.subtitle { color: #888; margin-bottom: 1.5rem; }
+.loading, .error { text-align: center; padding: 3rem; }
+
+.layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+
+.user-list { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: white;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+.user-card:hover, .user-card.active { border-color: #667eea; }
+.user-card h3 { font-size: 0.95rem; margin: 0; }
+.user-card p { font-size: 0.8rem; color: #888; margin: 0; }
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #667eea;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.user-detail {
+  background: white;
+  border: 2px solid #667eea;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+.user-detail h2 { margin-bottom: 1rem; color: #667eea; }
+.user-detail p { margin-bottom: 0.5rem; font-size: 0.9rem; }
+
+@media (max-width: 640px) { .layout { grid-template-columns: 1fr; } }
